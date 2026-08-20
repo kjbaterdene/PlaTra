@@ -4,7 +4,7 @@ import math
 from datetime import datetime
 from timezonefinder import TimezoneFinder
 import pytz
-from main import start_polling, get_latest, LATITUDE, LONGITUDE
+from main import start_polling, get_latest, LATITUDE, LONGITUDE, RADIUS
 
 start_polling()
 tf = TimezoneFinder()
@@ -51,7 +51,7 @@ body { background-color: #111217 !important; }
 </style>
 ''')
 
-RANGE_NM = 5  # matches tracker.py RADIUS
+RANGE_NM = RADIUS  # matches tracker.py RADIUS
 
 
 def build_radar_svg(planes):

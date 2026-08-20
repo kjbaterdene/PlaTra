@@ -7,7 +7,7 @@ from geopy.distance import geodesic
 
 LATITUDE = 38.97691776346717
 LONGITUDE = -95.25730774007867
-RADIUS = 5
+RADIUS = 5 # Nautical Miles
 POLL_INTERVAL = 10  # seconds between API calls
 
 latest_data = {"planes": [], "updated_at": None}
