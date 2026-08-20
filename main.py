@@ -5,8 +5,8 @@ import json
 import requests
 from geopy.distance import geodesic
 
-LATITUDE = 41.979654145979715
-LONGITUDE = -87.90363070440677
+LATITUDE = 38.97691776346717
+LONGITUDE = -95.25730774007867
 RADIUS = 5
 POLL_INTERVAL = 10  # seconds between API calls
 
